@@ -1,5 +1,5 @@
 {
- "ultima_verificacao": "2026-12-09T19:28:30",
+ "ultima_verificacao": "2026-12-09T19:31:17",
  "processos": {
   "40026218720268260260": {
    "inicializado": true,
@@ -33,7 +33,7 @@
     "DataJud falhou — dados anteriores preservados (HTTPError: 401 Client Error: Unauthorized for url: https://api-publica.datajud.cnj.jus.br/api_publica_tjsp/_search). Chave recusada: confira a chave atual em datajud-wiki.cnj.jus.br/api-publica/acesso e defina DATAJUD_API_KEY."
    ],
    "fontes_ok_em": {
-    "DJEN": "2026-12-09T19:28:30"
+    "DJEN": "2026-12-09T19:31:17"
    },
    "resumo": "- Houve uma movimentação importante no processo de Recuperação Judicial do Grupo Ekko, publicada em 30/11/2026.\n- O juízo registrou o pedido de recuperação judicial feito pelo grupo empresarial (que inclui diversas empresas como Ekko Group e SPEs), apontando crise financeira decorrente de fatores como custos da construção civil, juros e conflitos societários.\n- O texto traz o histórico da empresa e os motivos alegados para a crise, mas os detalhes sobre editais de credores, prazos específicos para habilitação ou divergência de crédito ainda não constam de forma completa no trecho disponibilizado.\n- Recomendamos acompanhar as próximas atualizações para verificar a publicação do edital com a relação de credores e a abertura de prazos.\n(Resumo gerado por IA — Gemini.)",
    "resumo_data": "2026-12-09T18:38:20",
@@ -680,7 +680,7 @@
     "DataJud falhou — dados anteriores preservados (HTTPError: 401 Client Error: Unauthorized for url: https://api-publica.datajud.cnj.jus.br/api_publica_tjsp/_search). Chave recusada: confira a chave atual em datajud-wiki.cnj.jus.br/api-publica/acesso e defina DATAJUD_API_KEY."
    ],
    "fontes_ok_em": {
-    "DJEN": "2026-12-09T19:28:30"
+    "DJEN": "2026-12-09T19:31:17"
    },
    "resumo": "- Houve uma movimentação recente no processo no dia 17/06/2026, com a distribuição do caso para a 35ª Câmara de Direito Privado do Tribunal de Justiça de São Paulo.\n- Em maio de 2026, foi publicada intimação para a apresentação de contrarrazões ao recurso de apelação interposto pela parte contrária, no prazo de 15 dias.\n- Anteriormente, em abril de 2026, o juiz rejeitou os embargos de declaração opostos.\n- Em março de 2026, foi proferida sentença julgando os pedidos totalmente procedentes para declarar a rescisão do contrato por culpa da ré, condenando-a à restituição integral dos valores pagos (R$ 110.575,01), ao pagamento de multa moratória, indenização por danos morais de R$ 5.000,00 para cada autor, além da declaração de inexigibilidade de cobranças futuras e condenação ao pagamento de custas e honorários advocatícios.\n(Resumo gerado por IA — Gemini.)",
    "resumo_data": "2026-12-09T18:38:20",
