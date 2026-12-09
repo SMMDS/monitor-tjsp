@@ -1,0 +1,691 @@
+{
+ "ultima_verificacao": "2026-12-09T19:28:30",
+ "processos": {
+  "40026218720268260260": {
+   "inicializado": true,
+   "dados": {},
+   "itens": [
+    {
+     "id": "dn-801892787",
+     "fonte": "DJEN",
+     "grau": "",
+     "data": "2026-11-30T00:00:00",
+     "titulo": "Intimação — Cartório da 1ª e 2ª Vara Reg. de Comp. Empresarial - Foro Espec. 1ª,7ªe 9ª RAJs",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dn-797838727",
+     "fonte": "DJEN",
+     "grau": "",
+     "data": "2026-11-26T00:00:00",
+     "titulo": "Lista de distribuição — Cartório da 1ª e 2ª Vara Reg. de Comp. Empresarial - Foro Espec. 1ª,7ªe 9ª RAJs",
+     "detalhe": "",
+     "link": ""
+    }
+   ],
+   "ultima_movimentacao": null,
+   "ultima_publicacao": {
+    "id": "dn-801892787",
+    "data": "2026-11-30T00:00:00"
+   },
+   "erros": [
+    "DataJud falhou — dados anteriores preservados (HTTPError: 401 Client Error: Unauthorized for url: https://api-publica.datajud.cnj.jus.br/api_publica_tjsp/_search). Chave recusada: confira a chave atual em datajud-wiki.cnj.jus.br/api-publica/acesso e defina DATAJUD_API_KEY."
+   ],
+   "fontes_ok_em": {
+    "DJEN": "2026-12-09T19:28:30"
+   },
+   "resumo": "- Houve uma movimentação importante no processo de Recuperação Judicial do Grupo Ekko, publicada em 30/11/2026.\n- O juízo registrou o pedido de recuperação judicial feito pelo grupo empresarial (que inclui diversas empresas como Ekko Group e SPEs), apontando crise financeira decorrente de fatores como custos da construção civil, juros e conflitos societários.\n- O texto traz o histórico da empresa e os motivos alegados para a crise, mas os detalhes sobre editais de credores, prazos específicos para habilitação ou divergência de crédito ainda não constam de forma completa no trecho disponibilizado.\n- Recomendamos acompanhar as próximas atualizações para verificar a publicação do edital com a relação de credores e a abertura de prazos.\n(Resumo gerado por IA — Gemini.)",
+   "resumo_data": "2026-12-09T18:38:20",
+   "ultima_novidade": "2026-12-09T12:32:39",
+   "status": "sem_novidade"
+  },
+  "40009923120268260405": {
+   "inicializado": true,
+   "dados": {
+    "classe": "Procedimento Comum Cível",
+    "orgao": "Juízo Titular I - 9ª Vara Cível da Comarca de Osasco",
+    "ajuizamento": "2026-01-15T09:26:35",
+    "atualizacao_datajud": "2026-07-02T06:18:10",
+    "assuntos": [
+     "Defeito, nulidade ou anulação"
+    ],
+    "graus": [
+     "G1"
+    ]
+   },
+   "itens": [
+    {
+     "id": "dn-641479063",
+     "fonte": "DJEN",
+     "grau": "",
+     "data": "2026-06-17T00:00:00",
+     "titulo": "Lista de distribuição — Gab. 05 - 35ª Câmara de Direito Privado",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-a97fc4ab36300310",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-06-15T13:22:24",
+     "titulo": "Remessa",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-883a9e98287ca8d4",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-06-09T01:48:23",
+     "titulo": "Decurso de Prazo",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-7d91e68247d1d68d",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-06-01T09:19:58",
+     "titulo": "Petição",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-9898df0bc454f6bf",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-05-14T07:15:14",
+     "titulo": "Publicação",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-ee40bb205154c6c4",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-05-13T03:24:08",
+     "titulo": "Disponibilização no Diário da Justiça Eletrônico",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dn-608901769",
+     "fonte": "DJEN",
+     "grau": "",
+     "data": "2026-05-13T00:00:00",
+     "titulo": "Intimação — UPJ da 5ª a 9ª Varas Civeis da Comarca de Osasco",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-4b67d19585d20927",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-05-12T13:40:30",
+     "titulo": "Expedida/certificada",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-a04cdf563cdbc095",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-05-12T13:40:29",
+     "titulo": "Expedida/certificada",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-fde9cecd0f1b01a4",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-05-12T13:40:29",
+     "titulo": "Outras Decisões",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-282f4f1ba1335359",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-05-11T15:43:32",
+     "titulo": "Conclusão",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-792a220623810775",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-05-08T01:41:05",
+     "titulo": "Decurso de Prazo",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-5d7b4c9063200b79",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-05-07T02:08:35",
+     "titulo": "Decurso de Prazo",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-144c67a288fe01d9",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-05-04T14:08:22",
+     "titulo": "Petição",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-6707459b62f7eaae",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-04-30T14:35:21",
+     "titulo": "Documento",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-4b2b61872b4d8120",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-04-23T01:36:28",
+     "titulo": "Decurso de Prazo",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-d9ca901b4f3d50bb",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-04-16T09:41:57",
+     "titulo": "Documento",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-64795d7a4f2a1ad3",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-04-16T09:41:57",
+     "titulo": "Expedida/Certificada",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-3ebb448c1552a31a",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-04-13T04:49:24",
+     "titulo": "Publicação",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-7786bf17286c9cc6",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-04-10T12:33:41",
+     "titulo": "Documento",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-be355134fb4cd1cc",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-04-10T06:14:46",
+     "titulo": "Disponibilização no Diário da Justiça Eletrônico",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dn-581745129",
+     "fonte": "DJEN",
+     "grau": "",
+     "data": "2026-04-10T00:00:00",
+     "titulo": "Intimação — UPJ da 5ª a 9ª Varas Civeis da Comarca de Osasco",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-4cccefa6902c5395",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-04-09T13:07:45",
+     "titulo": "Expedida/certificada",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-12b66708fd78c756",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-04-09T13:07:44",
+     "titulo": "Não Acolhimento de Embargos de Declaração",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-8a6be80260ef7ede",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-04-02T09:28:34",
+     "titulo": "Conclusão",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-919d50ecee4985de",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-04-02T09:28:34",
+     "titulo": "Petição",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-3ff3304b0596969a",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-26T04:55:46",
+     "titulo": "Publicação",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-aabacc4dabc06f6b",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-25T04:38:09",
+     "titulo": "Disponibilização no Diário da Justiça Eletrônico",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dn-568623587",
+     "fonte": "DJEN",
+     "grau": "",
+     "data": "2026-03-25T00:00:00",
+     "titulo": "Intimação — UPJ da 5ª a 9ª Varas Civeis da Comarca de Osasco",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-7bdd1051039efa80",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-24T14:50:42",
+     "titulo": "Expedida/certificada",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-6aae32aa8c3b27b2",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-24T14:50:41",
+     "titulo": "Procedência",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-7249b7f7fb0ca32f",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-24T14:39:52",
+     "titulo": "Conclusão",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-011a5fac2bd25656",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-18T13:45:11",
+     "titulo": "Petição",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-88bcb1c619812e2c",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-16T05:45:52",
+     "titulo": "Publicação",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-4e4f3d977f5b7e90",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-13T05:02:08",
+     "titulo": "Disponibilização no Diário da Justiça Eletrônico",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dn-558425417",
+     "fonte": "DJEN",
+     "grau": "",
+     "data": "2026-03-13T00:00:00",
+     "titulo": "Intimação — UPJ da 5ª a 9ª Varas Civeis da Comarca de Osasco",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-9e36186c74f06fca",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-12T20:10:18",
+     "titulo": "Expedida/certificada",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-e932165c7f68df92",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-12T20:10:17",
+     "titulo": "Mero expediente",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-2a5d72842c72affc",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-12T18:50:26",
+     "titulo": "Conclusão",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-92a171b746ffe244",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-11T10:04:55",
+     "titulo": "Petição",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-3965ff15c34dece8",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-11T10:03:23",
+     "titulo": "Petição",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-2d67631675b0abe3",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-03-05T01:10:17",
+     "titulo": "Decurso de Prazo",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-3b781114eb614770",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-02-19T12:28:27",
+     "titulo": "Documento",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-2b2fba00f2ac7c48",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-02-14T23:57:00",
+     "titulo": "Confirmada",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-319fc7703f7336f2",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-02-06T03:55:52",
+     "titulo": "Publicação",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-26b55acf967b5943",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-02-05T14:01:33",
+     "titulo": "Expedição de documento",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-060484c75c4253ec",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-02-05T02:44:50",
+     "titulo": "Disponibilização no Diário da Justiça Eletrônico",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dn-522919364",
+     "fonte": "DJEN",
+     "grau": "",
+     "data": "2026-02-05T00:00:00",
+     "titulo": "Intimação — UPJ da 5ª a 9ª Varas Civeis da Comarca de Osasco",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-a13becfb39034a1b",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-02-04T14:08:07",
+     "titulo": "Expedida/certificada",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-6477c80048f18159",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-02-04T14:08:06",
+     "titulo": "Expedida/certificada",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-c31a57c46bf4e3cc",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-02-04T14:08:06",
+     "titulo": "Outras Decisões",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-8768eeb915601108",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-02-04T10:50:29",
+     "titulo": "Conclusão",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-87b466e79fb857c4",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-31T01:15:54",
+     "titulo": "Documento",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-139a34b4876c5ff8",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-29T09:05:00",
+     "titulo": "Documento",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-efe800d72b212c91",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-27T12:01:07",
+     "titulo": "Movimento 15216",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-eda2a0266dda9108",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-27T12:01:07",
+     "titulo": "Expedida/Certificada",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-cbf35c7bbf47fb9b",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-27T12:00:38",
+     "titulo": "Conclusão",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-729b761bab531c50",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-27T11:56:51",
+     "titulo": "Retificação de Classe Processual",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-a7b36d29a032220d",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-27T11:14:33",
+     "titulo": "Petição",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-ebd524eda2324e97",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-20T03:34:18",
+     "titulo": "Publicação",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-4b9c70915d64e7a0",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-19T02:06:30",
+     "titulo": "Disponibilização no Diário da Justiça Eletrônico",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dn-504427477",
+     "fonte": "DJEN",
+     "grau": "",
+     "data": "2026-01-19T00:00:00",
+     "titulo": "Lista de distribuição — UPJ da 5ª a 9ª Varas Civeis da Comarca de Osasco",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dn-504551915",
+     "fonte": "DJEN",
+     "grau": "",
+     "data": "2026-01-19T00:00:00",
+     "titulo": "Intimação — UPJ da 5ª a 9ª Varas Civeis da Comarca de Osasco",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-c0f6b1fff31df304",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-16T10:00:46",
+     "titulo": "Ato ordinatório",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-e8dbd77ccb844e97",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-16T09:34:36",
+     "titulo": "Expedida/certificada",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-c9bdb9c0ae703f35",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-15T09:27:34",
+     "titulo": "Expedida/Certificada",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-06d87933f531d1df",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-15T09:27:33",
+     "titulo": "Documento",
+     "detalhe": "",
+     "link": ""
+    },
+    {
+     "id": "dj-74ca3199381d61e5",
+     "fonte": "DataJud",
+     "grau": "G1",
+     "data": "2026-01-15T09:26:35",
+     "titulo": "Distribuição",
+     "detalhe": "",
+     "link": ""
+    }
+   ],
+   "ultima_movimentacao": {
+    "id": "dj-a97fc4ab36300310",
+    "data": "2026-06-15T13:22:24"
+   },
+   "ultima_publicacao": {
+    "id": "dn-641479063",
+    "data": "2026-06-17T00:00:00"
+   },
+   "erros": [
+    "DataJud falhou — dados anteriores preservados (HTTPError: 401 Client Error: Unauthorized for url: https://api-publica.datajud.cnj.jus.br/api_publica_tjsp/_search). Chave recusada: confira a chave atual em datajud-wiki.cnj.jus.br/api-publica/acesso e defina DATAJUD_API_KEY."
+   ],
+   "fontes_ok_em": {
+    "DJEN": "2026-12-09T19:28:30"
+   },
+   "resumo": "- Houve uma movimentação recente no processo no dia 17/06/2026, com a distribuição do caso para a 35ª Câmara de Direito Privado do Tribunal de Justiça de São Paulo.\n- Em maio de 2026, foi publicada intimação para a apresentação de contrarrazões ao recurso de apelação interposto pela parte contrária, no prazo de 15 dias.\n- Anteriormente, em abril de 2026, o juiz rejeitou os embargos de declaração opostos.\n- Em março de 2026, foi proferida sentença julgando os pedidos totalmente procedentes para declarar a rescisão do contrato por culpa da ré, condenando-a à restituição integral dos valores pagos (R$ 110.575,01), ao pagamento de multa moratória, indenização por danos morais de R$ 5.000,00 para cada autor, além da declaração de inexigibilidade de cobranças futuras e condenação ao pagamento de custas e honorários advocatícios.\n(Resumo gerado por IA — Gemini.)",
+   "resumo_data": "2026-12-09T18:38:20",
+   "ultima_novidade": "2026-12-09T12:32:39",
+   "status": "sem_novidade"
+  }
+ }
+}

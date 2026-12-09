@@ -1,0 +1,13 @@
+# Copie este arquivo para "segredos.local.ps1" (que NÃO vai para o GitHub) e preencha.
+$env:PROCESSOS_LISTA = "4002621-87.2026.8.26.0260,4000992-31.2026.8.26.0405"
+$env:RESEND_API_KEY  = "re_COLE_AQUI"
+$env:GEMINI_API_KEY  = "COLE_AQUI"
+$env:GITHUB_REPOSITORY = "SMMDS/monitor-tjsp"   # usado para montar o link do painel nos e-mails
+
+# Opcionais (os valores abaixo já são os padrões; só descomente para mudar):
+# $env:EMAIL_DESTINO  = "smurillodias@gmail.com"
+# $env:EMAIL_ADVOGADO = "marcelobadv@gmail.com"
+# $env:NOME_ADVOGADO  = "Dr. Marcelo"
+# $env:NOME_CLIENTE   = "Sandro Murillo Moreira Dias"
+# $env:CONTEXTO_CLIENTE = "Descreva seu papel em cada processo (ex.: credor, autor, réu) para o Gemini explicar melhor."
+# $env:PUBLICAR_TEXTO = "1"   # NÃO recomendado: o padrão (0) mantém o teor só nos e-mails; 1 publica o teor no painel público

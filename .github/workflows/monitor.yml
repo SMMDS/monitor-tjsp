@@ -1,0 +1,61 @@
+name: Monitor TJSP
+
+# ATENÇÃO: o DJEN recusa (HTTP 403) consultas vindas dos servidores do GitHub.
+# Hoje o monitor roda no PC (rodar_local.ps1 + Agendador de Tarefas). Este workflow
+# está desativado (gh workflow disable monitor.yml); mantenha assim, a menos que o
+# acesso a partir do GitHub passe a funcionar.
+
+on:
+  schedule:
+    # 12:00 UTC = 09:00 em Brasília (UTC-3), às segundas, quartas e sextas.
+    - cron: "0 12 * * 1,3,5"
+  workflow_dispatch:
+    inputs:
+      forcar_reprocessamento:
+        description: "Reprocessar os últimos registros agora (teste: Gemini + e-mail só para você; o advogado NÃO é acionado)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monitor-tjsp
+  cancel-in-progress: false
+
+jobs:
+  monitorar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Executar monitor
+        env:
+          PROCESSOS_LISTA: ${{ secrets.PROCESSOS_LISTA }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DATAJUD_API_KEY: ${{ secrets.DATAJUD_API_KEY }}
+          FORCAR_REPROCESSAMENTO: ${{ inputs.forcar_reprocessamento }}
+        run: python src/monitor.py
+
+      - name: Publicar atualizações (commit + push)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/estado.json docs/index.html
+          if git diff --cached --quiet; then
+            echo "Nada a commitar."
+          else
+            git commit -m "chore: atualização automática do monitor"
+            git push
+          fi
